@@ -53,6 +53,7 @@ cp workflow/profile/config_slurm.yaml $HOME/.config/snakemake/name_of_profile/co
 
 You can change the profile file according to your preferences. 
 
+IMPORTANT: you also need to update the name of your project in the file
 
 ### Running the pipeline
 
