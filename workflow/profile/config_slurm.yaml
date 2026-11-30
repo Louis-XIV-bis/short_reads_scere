@@ -9,7 +9,7 @@ cluster:
     --account=mps_chrom_cp_nb
 default-resources:
   - partition=fast
-  - account=mps_chrom_cp_nb
+  - account=<your_project_name>
   - mem_mb=100000
   - cpu_per_task=8
   
