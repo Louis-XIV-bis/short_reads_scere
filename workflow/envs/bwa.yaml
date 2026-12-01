@@ -1,4 +1,3 @@
-name: /shared/ifbstor1/projects/mps_chrom_cp_nb/envs/bwa
 channels:
   - conda-forge
   - bioconda
@@ -13,4 +12,3 @@ dependencies:
   - libxcrypt=4.4.36
   - libzlib=1.3.1
   - perl=5.32.1
-prefix: /shared/ifbstor1/projects/mps_chrom_cp_nb/envs/bwa
