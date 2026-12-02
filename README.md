@@ -50,6 +50,7 @@ The file used already exist in the **/workflow/profile/** directory.
 mkdir $HOME/.config/snakemake/name_of_profile
 cp workflow/profile/config_slurm.yaml $HOME/.config/snakemake/name_of_profile/config.yaml
 ```
+Then, you need to change the account by your projet name. ! 
 
 You can change the profile file according to your preferences. 
 
